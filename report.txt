@@ -12,3 +12,14 @@ git commit -m "Добавлен отчёт: описаны шаги 1 и 2"
 git checkout -b report-branch
 git add report.txt
 git commit -m "В ветке report-branch добавлены шаги 3-5"
+шаг 6: провели слияние изменений в основную ветку
+git checkout main
+git merge report-branch
+шаг 7: связываемся с сайтом github и добавляем нашу работу
+git branch -M main
+git remote add origin https://github.com/KarbonBaton/homework-IIT.git
+git push -u origin main
+шаг 8: загружаем вебсайт в другой репозиторий
+git branch -M main
+git remote add origin https://github.com/KarbonBaton/static-website.git
+git push -u origin main
